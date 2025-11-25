@@ -1,0 +1,447 @@
+/* Public Pages Styles */
+
+/* Header */
+._public_header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+._public_nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+._public_logo img {
+  height: 32px;
+}
+
+._public_nav_links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+._public_nav_links a {
+  color: #666;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+._public_nav_links a:hover {
+  color: #1890ff;
+}
+
+._public_login_btn {
+  background: #1890ff;
+  color: #fff !important;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+._public_login_btn:hover {
+  background: #096dd9;
+}
+
+/* Main Content */
+._public_main {
+  min-height: calc(100vh - 200px);
+}
+
+/* Footer */
+._public_footer {
+  background: #f8f9fa;
+  padding: 60px 0 20px;
+  margin-top: 60px;
+}
+
+._footer_content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+._footer_brand {
+  max-width: 300px;
+}
+
+._footer_brand img {
+  height: 32px;
+  margin-bottom: 16px;
+}
+
+._footer_brand p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+._footer_links {
+  display: flex;
+  gap: 60px;
+}
+
+._footer_column h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+._footer_column a {
+  display: block;
+  color: #666;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 10px;
+  transition: color 0.2s;
+}
+
+._footer_column a:hover {
+  color: #1890ff;
+}
+
+._footer_bottom {
+  border-top: 1px solid #e0e0e0;
+  padding-top: 20px;
+  text-align: center;
+}
+
+._footer_bottom p {
+  color: #999;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* About Page */
+._about_page {
+  padding-bottom: 60px;
+}
+
+._about_hero {
+  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  color: #fff;
+  padding: 80px 0;
+  text-align: center;
+}
+
+._about_hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+._hero_subtitle {
+  font-size: 20px;
+  opacity: 0.9;
+}
+
+._about_mission {
+  padding: 80px 0;
+}
+
+._about_mission h2 {
+  font-size: 32px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 24px;
+}
+
+._about_mission p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+._about_image {
+  max-width: 100%;
+  height: auto;
+}
+
+._about_values {
+  background: #f8f9fa;
+  padding: 80px 0;
+}
+
+._about_values h2 {
+  font-size: 32px;
+  font-weight: 600;
+  color: #333;
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+._value_card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 32px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  height: 100%;
+}
+
+._value_icon {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #e6f7ff 0%, #bae7ff 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+  color: #1890ff;
+}
+
+._value_card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+._value_card p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+._about_stats {
+  padding: 60px 0;
+}
+
+._stat_item {
+  padding: 20px;
+}
+
+._stat_number {
+  display: block;
+  font-size: 48px;
+  font-weight: 700;
+  color: #1890ff;
+  margin-bottom: 8px;
+}
+
+._stat_label {
+  color: #666;
+  font-size: 16px;
+}
+
+._about_cta {
+  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  color: #fff;
+  padding: 80px 0;
+}
+
+._about_cta h2 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+._about_cta p {
+  font-size: 18px;
+  opacity: 0.9;
+  margin-bottom: 32px;
+}
+
+._cta_button {
+  display: inline-block;
+  background: #fff;
+  color: #1890ff;
+  padding: 14px 40px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+._cta_button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Legal Pages (Privacy, Terms) */
+._legal_page {
+  padding: 60px 0;
+}
+
+._legal_content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+._legal_header {
+  text-align: center;
+  margin-bottom: 48px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid #eee;
+}
+
+._legal_header h1 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+._last_updated {
+  color: #999;
+  font-size: 14px;
+}
+
+._legal_section {
+  margin-bottom: 40px;
+}
+
+._legal_section h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #eee;
+}
+
+._legal_section h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #444;
+  margin: 20px 0 12px;
+}
+
+._legal_section p {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+._legal_section ul {
+  padding-left: 24px;
+  margin-bottom: 16px;
+}
+
+._legal_section li {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 8px;
+}
+
+._legal_section li strong {
+  color: #333;
+}
+
+/* Dark Mode */
+._dark_wrapper ._public_header {
+  background: #1a1a1a;
+  border-color: #333;
+}
+
+._dark_wrapper ._public_nav_links a {
+  color: #999;
+}
+
+._dark_wrapper ._public_nav_links a:hover {
+  color: #1890ff;
+}
+
+._dark_wrapper ._public_footer {
+  background: #1a1a1a;
+}
+
+._dark_wrapper ._footer_brand p,
+._dark_wrapper ._footer_column a,
+._dark_wrapper ._footer_bottom p {
+  color: #999;
+}
+
+._dark_wrapper ._footer_column h4 {
+  color: #fff;
+}
+
+._dark_wrapper ._footer_bottom {
+  border-color: #333;
+}
+
+._dark_wrapper ._about_values {
+  background: #1a1a1a;
+}
+
+._dark_wrapper ._value_card {
+  background: #2a2a2a;
+}
+
+._dark_wrapper ._value_card h3 {
+  color: #fff;
+}
+
+._dark_wrapper ._legal_header h1,
+._dark_wrapper ._legal_section h2 {
+  color: #fff;
+}
+
+._dark_wrapper ._legal_section h3 {
+  color: #ddd;
+}
+
+._dark_wrapper ._legal_section p,
+._dark_wrapper ._legal_section li {
+  color: #bbb;
+}
+
+._dark_wrapper ._legal_section li strong {
+  color: #fff;
+}
+
+._dark_wrapper ._legal_section h2 {
+  border-color: #333;
+}
+
+._dark_wrapper ._legal_header {
+  border-color: #333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  ._public_nav_links {
+    gap: 16px;
+  }
+
+  ._footer_links {
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  ._about_hero h1 {
+    font-size: 32px;
+  }
+
+  ._about_mission,
+  ._about_values,
+  ._about_cta {
+    padding: 40px 0;
+  }
+
+  ._stat_number {
+    font-size: 36px;
+  }
+
+  ._legal_header h1 {
+    font-size: 28px;
+  }
+
+  ._legal_section h2 {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,890 @@
+/* Import Bootstrap */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+/* Import custom CSS files */
+@import './styles/common.css';
+@import './styles/main.css';
+@import './styles/responsive.css';
+@import './styles/public.css';
+@import './styles/landing.css';
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Poppins', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
+  }
+}
+
+/* Comment and Reply Styles */
+._comment_count_btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: inherit;
+  font-size: inherit;
+  padding: 0;
+}
+
+._comment_count_btn:hover {
+  text-decoration: underline;
+}
+
+._loading_comments,
+._no_comments {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+  font-size: 14px;
+}
+
+._comment_reply_list li button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  padding: 0;
+  color: rgba(0, 0, 0, 0.6);
+  transition: color 0.2s ease;
+}
+
+._comment_reply_list li button:hover {
+  color: #1890FF;
+}
+
+._comment_reply_list li button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+._liked_btn span {
+  color: #1890FF !important;
+  font-weight: 600 !important;
+}
+
+._reply_item {
+  margin-left: 40px;
+  margin-top: 12px;
+}
+
+._reply_item ._comment_img1 {
+  width: 32px;
+  height: 32px;
+}
+
+._reply_item ._comment_name_title {
+  font-size: 13px;
+}
+
+._reply_item ._comment_status_text {
+  font-size: 13px;
+}
+
+._replies_section {
+  margin-top: 12px;
+}
+
+._reply_form_box {
+  margin-top: 12px;
+  padding: 10px;
+  background: #f5f5f5;
+  border-radius: 8px;
+}
+
+._reply_submit_btn {
+  color: #1890FF !important;
+  font-weight: 600 !important;
+}
+
+._reply_submit_btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+._post_comment_btn {
+  color: #1890FF !important;
+  font-weight: bold !important;
+}
+
+._post_comment_btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+._total_reactions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+
+._total_react {
+  display: flex;
+  align-items: center;
+}
+
+._total {
+  font-size: 12px;
+  color: #666;
+  margin-left: 4px;
+}
+
+._feed_reaction:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Dark mode support */
+._dark_wrapper ._reply_form_box {
+  background: #2d2d2d;
+}
+
+._dark_wrapper ._loading_comments,
+._dark_wrapper ._no_comments {
+  color: #999;
+}
+
+._dark_wrapper ._comment_reply_list li button {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+._dark_wrapper ._comment_reply_list li button:hover {
+  color: #1890FF;
+}
+
+/* CreatePost Image Preview Styles */
+._image_preview_container {
+  margin-top: 16px;
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+._image_preview_wrapper {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+}
+
+._image_preview {
+  max-width: 100%;
+  max-height: 300px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+._remove_image_btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 28px;
+  height: 28px;
+  background: rgba(0, 0, 0, 0.7);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transition: background 0.2s ease;
+}
+
+._remove_image_btn:hover {
+  background: rgba(0, 0, 0, 0.9);
+}
+
+._remove_image_btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+._feed_inner_text_area_btn_link:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Dark mode support for CreatePost */
+._dark_wrapper ._image_preview_container {
+  background: #2d2d2d;
+}
+
+/* Infinite scroll trigger */
+._load_more_trigger {
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Liked users avatars */
+._liked_users_avatars {
+  display: flex;
+  align-items: center;
+  margin-right: 8px;
+}
+
+._liked_user_avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #fff;
+  position: relative;
+}
+
+._liked_avatar_img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+._feed_inner_timeline_total_reacts_image {
+  display: flex;
+  align-items: center;
+}
+
+/* Logout button styles */
+._logout_btn {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+._logout_btn:hover {
+  background: #fff5f5;
+}
+
+._logout_btn:hover ._nav_drop_info {
+  color: #dc3545;
+}
+
+._logout_btn:hover ._nav_drop_info span svg path {
+  stroke: #dc3545;
+}
+
+._logout_btn:active {
+  background: #ffebeb;
+}
+
+/* Dark mode logout button */
+._dark_wrapper ._logout_btn:hover {
+  background: rgba(220, 53, 69, 0.1);
+}
+
+._dark_wrapper ._logout_btn:hover ._nav_drop_info {
+  color: #ff6b6b;
+}
+
+._dark_wrapper ._logout_btn:hover ._nav_drop_info span svg path {
+  stroke: #ff6b6b;
+}
+
+/* Post visibility styles */
+._visibility_tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  cursor: default;
+}
+
+._visibility_public {
+  color: #52c41a;
+  background: rgba(82, 196, 26, 0.1);
+}
+
+._visibility_private {
+  color: #fa8c16;
+  background: rgba(250, 140, 22, 0.1);
+}
+
+._visibility_tag svg {
+  flex-shrink: 0;
+}
+
+/* Dark mode visibility */
+._dark_wrapper ._visibility_public {
+  color: #73d13d;
+  background: rgba(115, 209, 61, 0.15);
+}
+
+._dark_wrapper ._visibility_private {
+  color: #ffa940;
+  background: rgba(255, 169, 64, 0.15);
+}
+
+/* Visibility Toggle Switch */
+._visibility_switch_wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-right: 16px;
+}
+
+._visibility_switch {
+  position: relative;
+  display: inline-block;
+  width: 52px;
+  height: 28px;
+  cursor: pointer;
+}
+
+._visibility_switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+._visibility_slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, #52c41a 0%, #73d13d 100%);
+  border-radius: 28px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+._visibility_slider::before {
+  content: '';
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  left: 3px;
+  bottom: 3px;
+  background: #fff;
+  border-radius: 50%;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+._visibility_icon {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  z-index: 1;
+}
+
+._visibility_icon_public {
+  left: 8px;
+  opacity: 0;
+  color: #fff;
+}
+
+._visibility_icon_private {
+  right: 8px;
+  opacity: 1;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Checked state (Private) */
+._visibility_switch input:checked + ._visibility_slider {
+  background: linear-gradient(135deg, #fa8c16 0%, #ffa940 100%);
+}
+
+._visibility_switch input:checked + ._visibility_slider::before {
+  transform: translateX(24px);
+}
+
+._visibility_switch input:checked + ._visibility_slider ._visibility_icon_public {
+  opacity: 1;
+}
+
+._visibility_switch input:checked + ._visibility_slider ._visibility_icon_private {
+  opacity: 0;
+}
+
+/* Hover effect */
+._visibility_switch:hover ._visibility_slider {
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1), 0 0 0 3px rgba(82, 196, 26, 0.15);
+}
+
+._visibility_switch input:checked + ._visibility_slider:hover,
+._visibility_switch:hover input:checked + ._visibility_slider {
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1), 0 0 0 3px rgba(250, 140, 22, 0.15);
+}
+
+/* Disabled state */
+._visibility_switch input:disabled + ._visibility_slider {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Label */
+._visibility_label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #52c41a;
+  transition: color 0.3s ease;
+  min-width: 50px;
+}
+
+._visibility_label_private {
+  color: #fa8c16;
+}
+
+/* Mobile adjustments */
+._visibility_switch_mobile {
+  margin-right: 8px;
+}
+
+._visibility_switch_mobile ._visibility_switch {
+  width: 44px;
+  height: 24px;
+}
+
+._visibility_switch_mobile ._visibility_slider::before {
+  width: 18px;
+  height: 18px;
+}
+
+._visibility_switch_mobile ._visibility_switch input:checked + ._visibility_slider::before {
+  transform: translateX(20px);
+}
+
+._visibility_switch_mobile ._visibility_icon_public {
+  left: 6px;
+}
+
+._visibility_switch_mobile ._visibility_icon_private {
+  right: 6px;
+}
+
+/* Dark mode toggle switch */
+._dark_wrapper ._visibility_slider {
+  background: linear-gradient(135deg, #389e0d 0%, #52c41a 100%);
+}
+
+._dark_wrapper ._visibility_switch input:checked + ._visibility_slider {
+  background: linear-gradient(135deg, #d46b08 0%, #fa8c16 100%);
+}
+
+._dark_wrapper ._visibility_label {
+  color: #73d13d;
+}
+
+._dark_wrapper ._visibility_label_private {
+  color: #ffa940;
+}
+
+/* User Avatar Initials */
+._user_avatar_initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 50%;
+  text-transform: uppercase;
+}
+
+._user_avatar_initials._txt_img {
+  width: 40px;
+  height: 40px;
+}
+
+._user_avatar_initials._comment_img {
+  width: 36px;
+  height: 28px;
+  font-size: 11px;
+}
+
+._user_avatar_initials._comment_img1 {
+  width: 32px;
+  height: 32px;
+  font-size: 12px;
+}
+
+._user_avatar_initials._post_img {
+  width: 44px;
+  height: 44px;
+  font-size: 15px;
+}
+
+/* Dark mode avatar */
+._dark_wrapper ._user_avatar_initials {
+  background: linear-gradient(135deg, #177ddc 0%, #1765ad 100%);
+}
+
+/* Feed Layout Fixes - Override main.css restrictions */
+/* CRITICAL: main.css sets height: 100vh and overflow: hidden which blocks scrolling */
+._layout_main_wrapper,
+._layout._layout_main_wrapper,
+._layout {
+  min-height: 100vh !important;
+  background-color: var(--bg1, #F0F2F5);
+  height: auto !important;
+  overflow: visible !important;
+  overflow-y: auto !important;
+}
+
+._layout_main_wrapper ._main_layout,
+._main_layout {
+  overflow: visible !important;
+  overflow-y: auto !important;
+  height: auto !important;
+  min-height: 100vh !important;
+  padding-top: 60px;
+}
+
+._layout_main_wrapper ._feed_inner_content,
+._feed_inner_content {
+  overflow-y: visible !important;
+  max-height: none !important;
+  height: auto !important;
+}
+
+/* Override any container that might block scrolling */
+.container,
+._custom_container,
+.row,
+[class*="col-"] {
+  overflow: visible !important;
+  height: auto !important;
+}
+
+/* Make sure body and html allow scrolling */
+html, body {
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  height: auto !important;
+  min-height: 100vh !important;
+}
+
+/* Ensure the main content area scrolls */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Infinite scroll trigger fix */
+._load_more_trigger {
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 50px;
+  background: transparent;
+  padding: 20px;
+}
+
+/* Spinner animation for loading */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+._spinner {
+  animation: spin 1s linear infinite;
+}
+
+/* Header Profile Dropdown Styles */
+._user_dropdown_wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+._nav_drop_btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+._nav_profile_btn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+._nav_profile_image {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+._nav_profile_btn:hover ._nav_profile_image {
+  border-color: #1890ff;
+}
+
+._nav_profile_img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+._nav_profile_arrow_btn {
+  border: none;
+  background: transparent;
+  padding: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+._nav_dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 8px;
+  background: var(--bg2, #fff);
+  width: 280px;
+  padding: 16px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.12);
+  border-radius: 8px;
+  z-index: 1050;
+  animation: dropdownFadeIn 0.2s ease;
+}
+
+@keyframes dropdownFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+._nav_dropdown_profile {
+  display: flex;
+  align-items: center;
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+._nav_dropdown_profile_image {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+._nav_drop_img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+._nav_dropdown_profile_txt {
+  flex: 1;
+  min-width: 0;
+}
+
+._nav_dropdown_profile_title {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--color6, #212121);
+  margin: 0 0 4px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+._nav_dropdown_profile_para {
+  font-size: 13px;
+  color: #1890ff;
+  margin: 0;
+}
+
+._nav_dropdown_list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+._nav_dropdown_list_item {
+  margin-bottom: 8px;
+}
+
+._nav_dropdown_list_item:last-child {
+  margin-bottom: 0;
+}
+
+._nav_dropdown_link {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: 6px;
+  color: var(--color7, #666);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+._nav_dropdown_link:hover {
+  background: #f5f5f5;
+  color: #1890ff;
+}
+
+._nav_drop_info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+._nav_drop_info span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: #ebf2ff;
+  border-radius: 50%;
+}
+
+/* Dark mode dropdown */
+._dark_wrapper ._nav_dropdown {
+  background: var(--bg5, #112032);
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+._dark_wrapper ._nav_dropdown_profile {
+  border-bottom-color: #2a3a4a;
+}
+
+._dark_wrapper ._nav_dropdown_profile_title {
+  color: #fff;
+}
+
+._dark_wrapper ._nav_dropdown_link {
+  color: #b7bcc1;
+}
+
+._dark_wrapper ._nav_dropdown_link:hover {
+  background: rgba(24, 144, 255, 0.1);
+  color: #1890ff;
+}
+
+._dark_wrapper ._nav_drop_info span {
+  background: rgba(55, 125, 255, 0.15);
+}
+
+/* Sticky Sidebar Styles - Fixed position with internal scroll */
+._sidebar_sticky {
+  position: fixed;
+  top: 80px;
+  height: calc(100vh - 100px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-bottom: 20px;
+  /* Hide scrollbar for Firefox */
+  scrollbar-width: none;
+  /* Hide scrollbar for IE, Edge */
+  -ms-overflow-style: none;
+}
+
+/* Hide scrollbar for Chrome, Safari, Opera */
+._sidebar_sticky::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Left sidebar positioning */
+.col-xl-3:first-child ._sidebar_sticky {
+  width: calc((100% - 1320px) / 2 + 280px);
+  max-width: 280px;
+  left: calc((100% - 1320px) / 2 + 12px);
+}
+
+/* Right sidebar positioning */
+.col-xl-3:last-child ._sidebar_sticky {
+  width: calc((100% - 1320px) / 2 + 280px);
+  max-width: 280px;
+  right: calc((100% - 1320px) / 2 + 12px);
+}
+
+/* For containers less than 1320px */
+@media (max-width: 1399px) {
+  .col-xl-3:first-child ._sidebar_sticky {
+    left: 12px;
+    width: 23%;
+    max-width: 260px;
+  }
+
+  .col-xl-3:last-child ._sidebar_sticky {
+    right: 12px;
+    width: 23%;
+    max-width: 260px;
+  }
+}
+
+
+/* Hide sidebar on tablet and mobile */
+@media (max-width: 991px) {
+  ._sidebar_sticky {
+    position: relative;
+    top: 0;
+    left: auto !important;
+    right: auto !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto;
+    max-height: none;
+    overflow: visible;
+  }
+}
